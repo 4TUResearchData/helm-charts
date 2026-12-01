@@ -2,8 +2,8 @@ apiVersion: v2
 name: djehuty
 description: Djehuty research-data repository (4TU.ResearchData) — pre-release, under active development
 type: application
-version: 0.2.1
-appVersion: "26.8"
+version: 0.2.2
+appVersion: "26.9.1"
 annotations:
   artifacthub.io/prerelease: "true"
   artifacthub.io/maturity: alpha
